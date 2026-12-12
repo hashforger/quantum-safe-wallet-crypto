@@ -257,8 +257,8 @@ qsw generates keys; how you handle them decides whether they stay safe.
 <summary><b>Build</b></summary>
 
 ```sh
-git clone https://github.com/hashforger/qsw.git
-cd qsw
+git clone https://github.com/hashforger/quantum-safe-wallet-crypto.git
+cd quantum-safe-wallet-crypto
 cargo build --release -p qsw
 ./target/release/qsw
 ```
