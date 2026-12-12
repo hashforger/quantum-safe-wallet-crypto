@@ -8,7 +8,6 @@ A self-custody, multi-chain wallet for the years before post-quantum signatures 
 [Quick start](#quick-start) · [Threat model](#threat-model) · [Mathematics](#the-mathematics) · [Usage](#usage) · [Build](#build-from-source) · [Security](#security) · [References](#references)
 
 </div>
-## TL;DR
 
 | Question | Answer |
 | :--- | :--- |
