@@ -1,0 +1,15 @@
+[package]
+name = "qsw"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "qsw"
+path = "src/main.rs"
+
+[dependencies]
+qsw-core = { path = "../core" }
+serde_json.workspace = true
+sha2.workspace = true
+rand.workspace = true
